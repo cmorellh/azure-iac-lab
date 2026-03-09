@@ -1,8 +1,7 @@
 # Azure IaC Lab — Claude Code Context
 
 ## Purpose
-Azure IaC portfolio lab — Microsoft ecosystem showcase for enterprise integration roles
-(e.g., Pharos Solutions Inc / PSI OneConnect platform).
+Azure IaC portfolio lab — Microsoft ecosystem showcase for enterprise integration roles.
 
 This repo demonstrates hands-on Azure/Terraform skills to complement AWS-centric experience.
 It is referenced in the `microsoft-enterprise-engineer` resume as a portfolio project.
