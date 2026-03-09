@@ -1,0 +1,10 @@
+# Copy this file to terraform.tfvars and fill in values
+# Never commit terraform.tfvars to version control
+
+location            = "East US"
+project_name        = "azure-iac-lab"
+environment         = "dev"
+vm_size             = "Standard_B1s"
+admin_username      = "azureuser"
+ssh_public_key_path = "~/.ssh/id_rsa.pub"
+allowed_ssh_cidr    = "YOUR_IP/32"  # Replace with your IP: curl ifconfig.me
